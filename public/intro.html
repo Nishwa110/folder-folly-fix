@@ -41,9 +41,9 @@
   /* top bar */
   .top{display:flex;align-items:center;justify-content:space-between;padding:18px 16px 0;position:relative;z-index:2}
   .top img{height:52px;width:auto;display:block}
-  .skip{border:1px solid var(--line);background:#fff;color:var(--ink);
+  .skip{border:none;background:transparent;color:var(--ink);
     font:600 13px inherit;cursor:pointer;padding:8px 14px;border-radius:999px;transition:.18s}
-  .skip:hover{border-color:var(--blue);background:#f4f8ff}
+  .skip:hover{color:var(--green);text-decoration:underline}
 
   /* swipe stage */
   main{flex:1;position:relative;overflow:hidden}
@@ -70,7 +70,7 @@
   @keyframes caret{0%,49%{opacity:1}50%,100%{opacity:0}}
   .sub{color:var(--muted);font-size:15px;line-height:1.5;margin-top:10px;min-height:1.5em}
 
-  .robot-wrap{position:relative;display:flex;align-items:center;justify-content:center;margin-top:auto;margin-bottom:auto}
+  .robot-wrap{position:relative;display:flex;align-items:center;justify-content:center;margin-top:auto;margin-bottom:auto;transform:translateY(-24px)}
   .robot{position:relative;width:190px;height:auto;border-radius:20px;animation:bob 4.2s ease-in-out infinite;
     filter:drop-shadow(0 20px 30px rgba(10,10,10,.18))}
   @keyframes bob{0%,100%{transform:translateY(-8px)}50%{transform:translateY(8px)}}

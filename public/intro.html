@@ -100,8 +100,8 @@
   /* profit arrow background */
   .bg-arrow{
     position:fixed;
-    bottom:-14%;
-    left:-14%;
+    top:50%;
+    left:50%;
     width:min(95vmin,860px);
     height:min(95vmin,860px);
     z-index:-1;
@@ -111,9 +111,9 @@
     animation:arrow-lift 3.2s cubic-bezier(.22,1,.36,1) .2s forwards;
   }
   @keyframes arrow-lift{
-    0%{opacity:0;transform:translate(0,0) scale(.85)}
+    0%{opacity:0;transform:translate(-50%,-50%) scale(.85)}
     55%{opacity:.38}
-    100%{opacity:.30;transform:translate(30vw,-26vh) scale(1)}
+    100%{opacity:.30;transform:translate(calc(-50% + 22vw),calc(-50% - 18vh)) scale(1)}
   }
 </style>
 </head>
